@@ -2,8 +2,8 @@
 
 In my VLSI Technology Sessional (EEE 476, CUET) I designed a full subtractor at transistor level in **Cadence Virtuoso (gpdk090, 90 nm)**: schematic, layout, DRC and LVS. In this project I describe the **same circuit in Verilog**, verify it with self-checking testbenches, and extend it to a **4-bit subtractor**.
 
-![Virtuoso schematic](images/virtuoso_schematic.png)
-![Virtuoso layout](images/virtuoso_layout.png)
+![Virtuoso schematic](images/Virtuoso_schematic.png)
+![Virtuoso layout](images/Virtuoso_layout.png)
 
 ## Designs
 
